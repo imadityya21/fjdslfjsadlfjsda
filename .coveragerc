@@ -1,0 +1,6 @@
+[run]
+source = fdsfdjlsf
+omit = 
+    tests/*
+    autoapp.py
+
